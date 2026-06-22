@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <title>Alke Wallet - Mi Cuenta</title>
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-dark shadow-sm">
+    <a class="navbar-brand font-weight-bold" href="#">Alke Wallet</a>
+    <span class="navbar-text text-white">Hola, Usuario</span>
+  </nav>
+
+  <div class="container my-5" style="max-width: 800px;">
+    
+    <div class="card p-4 text-white text-center mb-4 border-0" style="background: linear-gradient(135deg, #2c3e50, #3498db); border-radius: 12px;">
+      <p class="mb-1 text-uppercase small" style="opacity: 0.8;">Saldo Total Disponible</p>
+      <h2 class="display-4 font-weight-bold" id="montoSaldo">$1.500.000</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 p-4 shadow-sm">
+          <h5 class="font-weight-bold mb-3 text-secondary">Transferir Fondos</h5>
+          
+          <form id="transferForm">
+            <div class="form-group">
+              <label for="destinatario">Seleccionar Destinatario:</label>
+              <select class="form-control" id="destinatario">
+                <option>Juan Pérez (Rut: 12.345.678-9)</option>
+                <option>María Ortega (Rut: 18.765.432-1)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="montoTransferir">Monto a Enviar ($):</label>
+              <input id="montoTransferir" placeholder="0" class="form-control" type="number" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block mt-4" style="background-color: #27ae60; border: none;">Realizar Envío</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 p-4 shadow-sm">
+          <h5 class="font-weight-bold mb-3 text-secondary">Últimos Movimientos</h5>
+          
+          <div class="table-responsive">
+            <table class="table table-sm table-hover mb-0">
+              <thead>
+                <tr><th>Detalle</th><th class="text-right">Monto</th></tr>
+              </thead>
+              <tbody id="listaMovimientos">
+                <tr><td>Depósito Inicial</td><td class="text-right text-success">+$1.500.000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
