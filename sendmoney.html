@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <title>Alke Wallet - Transferir Fondos</title>
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-dark shadow-sm">
+    <a class="navbar-brand font-weight-bold" href="menu.html">← Volver al Menú</a>
+    <span class="navbar-text text-white">Enviar Dinero</span>
+  </nav>
+
+  <div class="container my-5" style="max-width: 500px;">
+    <div class="card p-4 shadow-sm">
+      <h4 class="font-weight-bold mb-4 text-secondary text-center">Nueva Transferencia</h4>
+      
+      <form id="transferForm">
+        <!-- Contenedor para lista de contactos exigida -->
+        <div class="form-group">
+          <label for="destinatario">Seleccionar Contacto:</label>
+          <select class="form-control" id="destinatario">
+            <option value="Juan Pérez">Juan Pérez (Rut: 12.345.678-9)</option>
+            <option value="María Ortega">María Ortega (Rut: 18.765.432-1)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="montoTransferir">Monto a Enviar ($):</label>
+          <input type="number" id="montoTransferir" class="form-control" placeholder="Ej: 20000" required min="1">
+        </div>
+        <button type="submit" class="btn btn-success btn-block mt-4" style="background-color: #27ae60; border: none;">Realizar Envío</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
